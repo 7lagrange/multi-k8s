@@ -13,7 +13,8 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test --env=jsdom",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "test:domutils": "node scripts/check-domutils.cjs"
   },
   "browserslist": {
     "production": [
@@ -26,5 +27,11 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "domutils": "4.1.2",
+    "renderkid": {
+      "css-select": "7.0.0"
+    }
   }
 }
